@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus AI · Offline</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Inter',-apple-system,system-ui,sans-serif;
+    height:100vh;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#e8f0fe,#f3e8fd 50%,#fde8ec);
+    color:#0f1419;text-align:center;padding:24px;
+  }
+  .card{
+    max-width:420px;background:#fff;border-radius:28px;padding:40px 32px;
+    box-shadow:0 24px 64px rgba(15,20,25,.16);border:1px solid #e5e9f0;
+  }
+  .logo{
+    font-size:2rem;font-weight:700;letter-spacing:-1.5px;
+    background:linear-gradient(135deg,#1a73e8,#9b72cb 50%,#d96570);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    margin-bottom:8px;
+  }
+  h1{font-size:1.25rem;font-weight:600;margin-bottom:10px}
+  p{color:#404850;font-size:.9rem;line-height:1.6;margin-bottom:22px}
+  button{
+    padding:13px 28px;border:none;border-radius:999px;
+    background:linear-gradient(135deg,#1a73e8,#9b72cb 50%,#d96570);
+    color:#fff;font-weight:600;font-size:.9rem;cursor:pointer;
+    box-shadow:0 2px 8px rgba(15,20,25,.08);
+  }
+  button:active{transform:scale(.97)}
+  .icon{font-size:2.5rem;margin-bottom:14px}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">📡</div>
+    <div class="logo">Nexus AI</div>
+    <h1>You're offline</h1>
+    <p>Internet connection check करें। App फिर से connect होते ही automatically load हो जाएगा।</p>
+    <button onclick="location.reload()">Retry</button>
+  </div>
+  <script>
+    window.addEventListener('online', () => location.reload());
+  </script>
+</body>
+</html>
